@@ -41,6 +41,25 @@ This project analyzes the Superstore Sales dataset using Python to uncover busin
 - Data Visualization
 - Business Insights
 - Python Programming
+- ## 📷 Project Visualizations
+
+### Monthly Sales Trend
+![Monthly Sales Trend](outputs/monthly_trend.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](outputs/correlation_heatmap.png)
+
+### Sales vs Profit
+![Sales vs Profit](outputs/sales_profit_scatter.png)
+
+### Discount vs Profit
+![Discount vs Profit](outputs/discount_boxplot.png)
+
+### Loss by Category
+![Loss by Category](outputs/loss_by_category.png)
+
+### Top 10 Products by Profit
+![Top Products](outputs/top_10_products_by_profit.png)
 
 ## 📂 Dataset
 Sample Superstore Dataset
